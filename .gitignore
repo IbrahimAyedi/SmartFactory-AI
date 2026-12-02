@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Datasets
+data/
+datasets/
+
+# AI models and checkpoints
+artifacts/
+checkpoints/
+weights/
+*.pt
+*.pth
+*.onnx
+*.safetensors
+
+# Experiments
+runs/
+outputs/
+logs/
+
+# Archives
+*.zip
+*.tar.gz
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+secrets/
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# IDE and operating system
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
